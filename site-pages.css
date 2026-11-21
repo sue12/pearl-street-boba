@@ -7,6 +7,7 @@
   --line: #e3d9d3;
 }
 
+/* Google Fonts: Inspiration for headings, Playfair Display for body copy. */
 * {
   box-sizing: border-box;
 }
@@ -17,8 +18,8 @@ html {
 
 body {
   margin: 0;
-  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
-  line-height: 1.5;
+  font-family: "Playfair Display", Georgia, serif;
+  line-height: 1.65;
   color: var(--ink);
   background:
     radial-gradient(circle at 8% 8%, rgba(226, 170, 179, 0.2), transparent 23rem),
@@ -47,7 +48,7 @@ body {
 
 .site-name {
   color: var(--plum);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Inspiration", cursive;
   font-size: 1.15rem;
   font-weight: bold;
   letter-spacing: -0.02em;
@@ -101,6 +102,18 @@ main {
   background: linear-gradient(135deg, #542044 0%, #79355d 54%, #ce716e 100%);
   border-radius: 1.5rem;
   box-shadow: 0 1.5rem 3.5rem rgba(84, 32, 68, 0.2);
+  animation: hero-enter 520ms ease-out both;
+}
+
+@keyframes hero-enter {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .landing-hero::before,
@@ -156,7 +169,7 @@ main {
   max-width: 11ch;
   margin: 0 0 0.8rem;
   color: #fff8f2;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Inspiration", cursive;
   font-size: clamp(2.8rem, 6vw, 5rem);
   font-weight: normal;
   letter-spacing: -0.055em;
@@ -205,7 +218,7 @@ main {
   font-weight: bold;
   text-decoration: none;
   box-shadow: 0 0.45rem 1rem rgba(45, 20, 39, 0.15);
-  transition: transform 160ms ease, box-shadow 160ms ease;
+  transition: background-color 160ms ease, color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
 }
 
 .landing-links a:last-child {
@@ -356,7 +369,7 @@ main {
 .flavor-card-body h3 {
   margin: 0.25rem 0;
   color: #fff8f2;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Inspiration", cursive;
   font-size: 1.65rem;
 }
 
@@ -379,7 +392,7 @@ main {
   max-width: 42rem;
   margin: 0;
   color: #fff8f2;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Inspiration", cursive;
   font-size: clamp(1.6rem, 3.5vw, 2.6rem);
   letter-spacing: -0.03em;
   line-height: 1.12;
@@ -413,7 +426,7 @@ main {
 .snapshot-item strong {
   display: block;
   color: var(--plum);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Inspiration", cursive;
   font-size: 1.15rem;
 }
 
@@ -480,7 +493,7 @@ main {
   right: 1rem;
   content: attr(data-step);
   color: rgba(84, 32, 68, 0.32);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Inspiration", cursive;
   font-size: 1.8rem;
   line-height: 1;
 }
@@ -558,7 +571,7 @@ main {
 h1,
 h2 {
   color: var(--plum);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Inspiration", cursive;
 }
 
 h1 {
@@ -929,14 +942,14 @@ h1 {
 
 .approach-item span {
   color: var(--berry);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Inspiration", cursive;
   font-size: 1.35rem;
 }
 
 .approach-item h3 {
   margin: 1.6rem 0 0.4rem;
   color: var(--plum);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Inspiration", cursive;
   font-size: 1.2rem;
 }
 
@@ -1060,6 +1073,20 @@ main > h1::after {
 .site-footer p:last-child {
   margin-bottom: 0;
   color: #e7c9d2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 @media (max-width: 700px) {
