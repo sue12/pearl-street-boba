@@ -166,11 +166,11 @@ main {
 }
 
 .landing-hero h1 {
-  max-width: 11ch;
+  max-width: 10ch;
   margin: 0 0 0.8rem;
   color: #fff8f2;
   font-family: "Inspiration", cursive;
-  font-size: clamp(2.8rem, 6vw, 5rem);
+  font-size: clamp(3.2rem, 7vw, 6rem);
   font-weight: normal;
   letter-spacing: -0.055em;
   line-height: 0.98;
@@ -221,11 +221,18 @@ main {
   transition: background-color 160ms ease, color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
 }
 
-.landing-links a:last-child {
+.landing-links a.landing-primary {
+  padding: 0.85rem 1.2rem;
+  font-size: 1rem;
+  box-shadow: 0 0.7rem 1.35rem rgba(45, 20, 39, 0.25);
+}
+
+.landing-links a:not(.landing-primary) {
   color: #fff8f2;
   background: transparent;
   border-color: rgba(255, 248, 242, 0.6);
   box-shadow: none;
+  font-size: 0.88rem;
 }
 
 .landing-links a:hover,
@@ -437,7 +444,7 @@ main {
 
 .landing-section-title {
   margin: 0;
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
   letter-spacing: -0.045em;
   line-height: 1;
 }
